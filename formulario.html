@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Mi primer sitio web</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">Inicio</a>
+       <a hersf="formulario.html">formulario de inscripcion</a>
+      </nav>
+    </header>
+    <main>
+<!--comentarios-->
+  <h1>Bienvenido a mi formulario</h1>
+  
+  <p>Vamos a aprender a crear formularios</p>
+    </main>
+    <section>
+        <formaction>
+          
+            <form action=" https://httpbin.org/post" method="post">
+                <input type="text" placeholder="indica tu nombre" name="nombre"/>
+                <br/>                
+                <input type="text" placeholder="indica tu apellido" name="apellido"/>
+                <br/>
+                <input type="number" placeholder="indica tu edad" name="edad"/>
+                <br/>
+                <input type="password" placeholder="indica tu contraseña" name="contraseña"/>
+                <br/>
+                <input type="email" placeholder="indica tu correo" name="correo"/>
+                
+                 <button type="submit">enviar</button>
+            <br/>
+            <input type="reset" balue="limpiar"/> 
+            <br/> 
+                <h2>Selecciona tu hobbe</h2>
+                <select name="hobbe" > 
+                  <option value="Hobbe"> jugar </option> 
+                   <option value="Hobbe"> Programar </option> 
+                
+                </select>
+
+                 <h2> Seleciona tus series favoritas</h2>
+                 <section>
+
+                  <form action="">  
+
+                  <input type="checkbox"Series" value="The walking dead" />the walking dead
+
+                  <input type="checkbox"Series" value="game of trone" /> game of trone
+
+                  <input type="checkbox"Series" value="elite" /> elite
+
+                  <input type="checkbox"Series" value="Moises y los Diez mandamientos" /> Moises y los Diez mandamientos
+                  
+                  <input type="checkbox"Series" value="Pasios de gavilanes" /> Pasios de gavilanes
+
+
+                 </section>
+                 <br/>
+
+                 <textarea name="comentarios" placeholder="Dejanos saber tus dudas"></textarea>
+
+
+                  
+                 <p> ¿Aceptas los terminos y condiciones ?</p>
+
+                  
+                 <section >
+                 
+
+                  <input type="radio" name="terminos" value="acepto"/>acepto
+
+                  <input type="radio" name="terminos" value=" no acepto"/>no acepto
+
+
+                 </section>
+
+            </form>
+        </formaction>
+
+    </main>
+     
+    </body>
+    </html>
